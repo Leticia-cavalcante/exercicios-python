@@ -6,12 +6,13 @@ Repositório com programas desenvolvidos em Python para praticar lógica de prog
 
 | Arquivo | Descrição | Conceitos |
 |---|---|---|
-| `tabela_hash_estados.py` | Armazena as siglas dos estados brasileiros e do DF em uma tabela hash de 10 posições, tratando colisões por encadeamento. | Tabela hash, lista encadeada, classes |
-| `triagem_pacientes.py` | Simula uma fila de triagem em que cartões A têm prioridade sobre cartões V. | Lista encadeada, fila de prioridade |
 | `calculadora_desconto.py` | Calcula o total de uma compra com desconto de 0%, 4%, 7% ou 11%, conforme o valor. | Condicionais, operações matemáticas |
+| `controle_estoque.py` | Controla entradas e saídas de produtos e mantém o histórico de movimentações. | Programação orientada a objetos, dicionários, listas, tratamento de erros |
+| `gerenciador_livraria.py` | Cadastra, consulta e remove livros. | Funções, listas, dicionários |
 | `orcamento_copiadora.py` | Gera o orçamento de uma copiadora por tipo de serviço, número de páginas e encadernação. | Funções, laços, tratamento de erros |
 | `pedidos_acai.py` | Registra pedidos de açaí e cupuaçu por tamanho e soma o valor total. | Laços, condicionais, acumulador |
-| `gerenciador_livraria.py` | Cadastra, consulta e remove livros. | Funções, listas, dicionários |
+| `tabela_hash_estados.py` | Armazena as siglas dos estados brasileiros e do DF em uma tabela hash de 10 posições, tratando colisões por encadeamento. | Tabela hash, lista encadeada, classes |
+| `triagem_pacientes.py` | Simula uma fila de triagem em que cartões A têm prioridade sobre cartões V. | Lista encadeada, fila de prioridade |
 
 ## Como executar
 
@@ -28,10 +29,6 @@ python nome_do_arquivo.py
 Em alguns sistemas, use `python3` no lugar de `python`.
 
 Nenhuma biblioteca externa é necessária.
-
-## Observação
-
-Os dados são mantidos apenas na memória e se perdem quando o programa é encerrado.
 
 ## Autora
 
